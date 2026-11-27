@@ -384,6 +384,33 @@
         </article>
 
         <div class="projects projects-2">
+          <!-- Latest: open dataset on Hugging Face (Nov 2026). Spans both columns. -->
+          <article class="card card-wide reveal" aria-labelledby="p-xden">
+            <div class="card-body">
+              <span class="kicker" data-i18n="xden.kicker">Nov 2026 · Dataset release · Hugging Face</span>
+              <h3 id="p-xden">XDen-1K-SIM</h3>
+              <p data-i18n="xden.d">
+                A simulation-ready extension of the XDen-1K density dataset. I turned 842 real-world objects into assets that
+                load directly into Isaac Sim (USD), MuJoCo (MJCF) and Gazebo (URDF), with mass, centre of mass and inertia
+                tensor computed from measured X-ray density instead of assuming uniform density. Collision shapes come from
+                convex decomposition (CoACD), and samples whose density did not match their mesh were removed.
+              </p>
+              <ol class="pipeline" aria-label="Pipeline stages">
+                <li data-i18n="xden.p1">Meshes + X-ray density</li>
+                <li data-i18n="xden.p2">Mass · CoM · inertia</li>
+                <li data-i18n="xden.p3">Convex collision</li>
+                <li>USD · MJCF · URDF</li>
+              </ol>
+              <p class="result"><b data-i18n="ui.result">Result</b> <span data-i18n="xden.res">842 objects, 3.7 g to 2.47 kg, published on Hugging Face with realistic weight distribution for Isaac Sim, MuJoCo and Gazebo.</span></p>
+              <ul class="tags" aria-label="Technologies">
+                <li>Isaac Sim</li><li>MuJoCo</li><li>Gazebo</li><li>USD · MJCF · URDF</li><li>CoACD</li><li>Hugging Face</li>
+              </ul>
+              <a class="btn btn-ghost btn-sm card-link" href="https://huggingface.co/datasets/viraatsworld/XDen-1K-SIM" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-external"/></svg> <span data-i18n="xden.cta">View dataset on Hugging Face</span>
+              </a>
+            </div>
+          </article>
+
           <article class="card reveal" aria-labelledby="p-thesis">
             <div class="media">
               <!-- TODO: add clip of an RL policy training/rolling out in Isaac Sim or MuJoCo -->
@@ -547,6 +574,13 @@
           <h2><span class="sec-num">06</span> <span data-i18n="res.title">Research &amp; publications</span></h2>
         </div>
         <ul class="entry-list reveal">
+          <li>
+            <a class="entry-link" href="https://huggingface.co/datasets/viraatsworld/XDen-1K-SIM" target="_blank" rel="noopener">
+              <span class="entry-year">2026</span>
+              <span class="entry-main"><b>XDen-1K-SIM</b><span data-i18n="res.xden.d">Dataset release · Hugging Face · simulation-ready objects with measured mass properties</span></span>
+              <span class="entry-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
           <li>
             <a class="entry-link" href="#p-thesis">
               <span class="entry-year" data-i18n="res.ongoing">Ongoing</span>

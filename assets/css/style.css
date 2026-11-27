@@ -330,6 +330,8 @@ a[data-todo][href="#"] { display: none !important; }
 @media (min-width: 900px) { .projects.projects-2 { grid-template-columns: repeat(2, 1fr); } }
 .card .pipeline { margin: 4px 0 14px; }
 .projects-2 .card .media { aspect-ratio: 21 / 8; }
+.card-wide { grid-column: 1 / -1; }
+.card .card-link { align-self: flex-start; margin-top: 14px; }
 
 .focus-grid { display: grid; gap: 16px; }
 @media (min-width: 760px) { .focus-grid { grid-template-columns: repeat(2, 1fr); } }

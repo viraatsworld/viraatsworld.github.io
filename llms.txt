@@ -18,6 +18,7 @@ Site available in English and German (?lang=de).
 - R&D Machine Learning Intern, E-bibil Technologies, remote (05/2020 to 09/2020).
 
 ## Projects
+- XDen-1K-SIM (Nov 2026, Hugging Face: https://huggingface.co/datasets/viraatsworld/XDen-1K-SIM): simulation-ready extension of the XDen-1K density dataset. 842 real-world objects as USD (Isaac Sim), MJCF (MuJoCo) and URDF (Gazebo), with mass, centre of mass and inertia tensor computed from measured X-ray density; CoACD convex collision shapes; masses from 3.7 g to 2.47 kg.
 - LEGO Pose Estimation, Nuremberg Messe 2025: end-to-end ROS 2 perception-to-pick-and-place pipeline (Intel RealSense, Behavior Trees, Docker), run continuously as a public demo.
 - Adaptive RL for constrained motion planning (master's thesis).
 - Dynamic Path Planning: ROS 2 with Gazebo, Isaac Sim, MoveIt and CuRobo; compared planner behaviour across simulators to find where trajectories diverged on real hardware.
