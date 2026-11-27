@@ -14,7 +14,7 @@ window.I18N_DE = {
   "nav.research": "Forschung",
   "nav.contact": "Kontakt",
   "hero.status": "Offen für Stellen in Robot Learning &amp; Robotik · umzugsbereit",
-  "hero.role": "<strong>Robotics Software Engineer</strong> · Robot Learning · Bewegungsplanung",
+  "hero.role": "<strong>Robotics AI Engineer</strong> · Robot Learning · Bewegungsplanung",
   "hero.p1": "Ich baue Manipulationssysteme für Roboter, die lernen, und bringe sie außerhalb des Simulators zum Laufen.",
   "hero.bio": "Über 2,5 Jahre am Fraunhofer IPA: Reinforcement Learning in Isaac Sim und MuJoCo, Bewegungsplanung mit MoveIt und CuRobo, YOLOv8-Perzeption und Inbetriebnahme auf Denso-Cobotta-, UR5e- und Yaskawa-GP7-Armen. M.Sc. Informatik an der Universität Stuttgart, mit einer Masterarbeit zu Sim-to-Real-RL.",
   "cta.cv": "Lebenslauf ansehen",

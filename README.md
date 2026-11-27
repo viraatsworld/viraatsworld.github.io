@@ -1,6 +1,6 @@
 # viraatsworld.github.io
 
-Personal portfolio of Viraat Saaran: Robotics Software Engineer (Reinforcement Learning · Sim2Real · Robotics).
+Personal portfolio of Viraat Saaran: Robotics AI Engineer (Reinforcement Learning · Sim2Real · Robotics).
 
 Plain HTML/CSS/vanilla JS, no build step. Push to `main` and GitHub Pages serves the root folder.
 
